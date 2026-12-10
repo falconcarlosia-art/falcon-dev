@@ -183,6 +183,11 @@ section{position:relative}
 .card p{color:var(--muted);font-size:.9rem;margin-bottom:18px}
 .card .go{font-size:.85rem;font-weight:600;color:var(--mint);display:inline-flex;gap:8px;transition:gap .3s}
 .card:hover .go{gap:14px}
+.card-feature{grid-column:1/-1;display:grid;grid-template-columns:1.4fr 1fr}
+.card-feature .bar{grid-column:1/-1}
+.card-feature .shot{border-right:1px solid var(--line)}
+.card-feature .body{align-self:center;padding:40px}
+.card-feature h3{font-size:1.9rem}
 
 /* ---------- Proceso ---------- */
 .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:34px;margin-top:52px}
@@ -249,6 +254,10 @@ footer a:hover{color:var(--mint)}
   .hero{min-height:auto;padding:120px 0 70px}
   .hero h1{font-size:clamp(2.2rem,9.5vw,3.2rem)}
   .caps,.svc,.steps,.work{grid-template-columns:1fr}
+  .card-feature{display:block}
+  .card-feature .shot{border-right:0}
+  .card-feature .body{padding:28px 28px 30px}
+  .card-feature h3{font-size:1.5rem}
   .scroll-cue{display:none}
   .head{margin-bottom:34px}
   .wa-float{width:50px;height:50px;font-size:1.2rem;bottom:16px;right:16px}
@@ -371,12 +380,32 @@ footer a:hover{color:var(--mint)}
     <div class="head reveal">
       <div>
         <span class="kicker">Trabajo seleccionado</span>
-        <h2>Menos promesas.<br>Proyectos que puedes visitar.</h2>
-        <p class="lead">Dos negocios distintos. Soluciones adaptadas a lo que cada uno ofrece.</p>
+        <h2>Menos promesas.<br>Proyectos reales, en uso.</h2>
+        <p class="lead">Software a la medida, un agente de IA y un CRM, y dos webs para negocios distintos. Cada solución, adaptada a lo que necesita.</p>
       </div>
       <a class="btn btn-ghost" href="#contacto">Conversemos sobre el tuyo ↗</a>
     </div>
     <div class="work">
+      <a class="card card-feature reveal" href="/agente-corporativo/">
+        <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>Carlos Falcón Agent</span></div>
+        <div class="shot"><img src="trabajos/agente-corporativo-card.jpg" width="1200" height="750" alt="Centro de mando de Carlos Falcón Agent, un agente corporativo de IA" loading="lazy"></div>
+        <div class="body">
+          <span class="tag">IA · Agente corporativo</span>
+          <h3>Carlos Falcón Agent</h3>
+          <p>Un agente de IA que lee el correo de la empresa, detecta lo urgente y prepara respuestas y decisiones para que la gerencia solo apruebe.</p>
+          <span class="go">Ver caso de estudio →</span>
+        </div>
+      </a>
+      <a class="card card-feature reveal" href="/crm-comercial/">
+        <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>Carlos Falcón CRM</span></div>
+        <div class="shot"><img src="trabajos/crm-comercial-card.jpg" width="1200" height="750" alt="Resumen gerencial de Carlos Falcón CRM con resumen de IA e indicadores de ventas" loading="lazy"></div>
+        <div class="body">
+          <span class="tag">Ventas B2B · CRM a la medida</span>
+          <h3>Carlos Falcón CRM</h3>
+          <p>Un CRM que el equipo comercial sí usa: pipeline que empuja a la acción, cotizaciones de marca, app móvil y una gerencia con resumen de IA.</p>
+          <span class="go">Ver caso de estudio →</span>
+        </div>
+      </a>
       <a class="card reveal" href="https://richardferro10x.com" target="_blank" rel="noopener noreferrer">
         <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>richardferro10x.com</span></div>
         <div class="shot"><img src="trabajos/richardferro.jpg" width="1200" height="750" alt="Vista del sitio Richard Ferro, cursos de terapia manual" loading="lazy"></div>

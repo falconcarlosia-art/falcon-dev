@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Inter, system-ui, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Arquitectura de Carlos Falcón Agent</title>
+  <desc id="d">Microsoft 365 alimenta a los workers, que clasifican con IA y guardan en PostgreSQL y Qdrant; el dashboard y el agente conversacional leen de ahí y notifican por Telegram y correo.</desc>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#52debb"/><stop offset="1" stop-color="#3aa98d"/></linearGradient>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#52debb"/></marker>
+    <style>
+      .box{fill:#0e100e;stroke:rgba(255,255,255,.14);stroke-width:1.5}
+      .hi{fill:#0d2b24;stroke:#52debb;stroke-width:1.5}
+      .h{fill:#f4f6f4;font-size:19px;font-weight:600;font-family:Poppins,Inter,system-ui,sans-serif}
+      .s{fill:#98a5a0;font-size:14px}
+      .k{fill:#52debb;font-size:12px;letter-spacing:.14em;font-weight:600}
+      .ln{stroke:#52debb;stroke-width:2;fill:none;marker-end:url(#a);opacity:.85}
+      .dl{stroke:#5c6b66;stroke-width:1.5;fill:none;stroke-dasharray:5 6}
+    </style>
+  </defs>
+  <rect width="1200" height="640" rx="24" fill="#0b0d0b"/>
+
+  <text x="60" y="64" class="k">FUENTES</text>
+  <rect x="60" y="84" width="250" height="120" rx="16" class="box"/>
+  <text x="84" y="124" class="h">Microsoft 365</text>
+  <text x="84" y="152" class="s">Outlook · Calendario · Teams</text>
+  <text x="84" y="176" class="s">Graph API (delta queries)</text>
+
+  <rect x="60" y="236" width="250" height="96" rx="16" class="box"/>
+  <text x="84" y="276" class="h">Voz y texto</text>
+  <text x="84" y="304" class="s">Micrófono · chat · atajos</text>
+
+  <text x="420" y="64" class="k">MOTOR</text>
+  <rect x="420" y="84" width="340" height="248" rx="16" class="hi"/>
+  <text x="446" y="124" class="h">Workers (Node + TypeScript)</text>
+  <text x="446" y="156" class="s">• Ingesta incremental de correos</text>
+  <text x="446" y="182" class="s">• Clasificación, prioridad y resumen con IA</text>
+  <text x="446" y="208" class="s">• Detección de compromisos y plazos</text>
+  <text x="446" y="234" class="s">• Borradores de respuesta</text>
+  <text x="446" y="260" class="s">• Lectura de adjuntos (PDF, Word, OCR)</text>
+  <text x="446" y="286" class="s">• Automatizaciones programadas (cron)</text>
+  <text x="446" y="312" class="s">• Seguimiento de delegaciones</text>
+
+  <text x="870" y="64" class="k">MODELOS</text>
+  <rect x="870" y="84" width="270" height="120" rx="16" class="box"/>
+  <text x="894" y="124" class="h">LLMs vía OpenRouter</text>
+  <text x="894" y="152" class="s">Análisis y generación</text>
+  <text x="894" y="176" class="s">Clasificador probabilístico</text>
+
+  <rect x="870" y="236" width="270" height="96" rx="16" class="box"/>
+  <text x="894" y="276" class="h">Embeddings</text>
+  <text x="894" y="304" class="s">Búsqueda por significado</text>
+
+  <text x="60" y="404" class="k">DATOS</text>
+  <rect x="60" y="424" width="250" height="150" rx="16" class="box"/>
+  <text x="84" y="464" class="h">PostgreSQL + Qdrant</text>
+  <text x="84" y="492" class="s">Correos, compromisos y</text>
+  <text x="84" y="516" class="s">decisiones auditadas;</text>
+  <text x="84" y="540" class="s">índice vectorial semántico</text>
+
+  <text x="420" y="404" class="k">EXPERIENCIA</text>
+  <rect x="420" y="424" width="340" height="150" rx="16" class="hi"/>
+  <text x="446" y="464" class="h">Dashboard + Agente</text>
+  <text x="446" y="492" class="s">Next.js · React · Tailwind</text>
+  <text x="446" y="516" class="s">Centro de mando, chat con tarjetas,</text>
+  <text x="446" y="540" class="s">voz a voz y aprobaciones</text>
+
+  <text x="870" y="404" class="k">CANALES</text>
+  <rect x="870" y="424" width="270" height="150" rx="16" class="box"/>
+  <text x="894" y="464" class="h">Notificaciones</text>
+  <text x="894" y="492" class="s">Telegram · correo</text>
+  <text x="894" y="516" class="s">Brief matutino y alertas</text>
+  <text x="894" y="540" class="s">Tareas en Outlook y Teams</text>
+
+  <path class="ln" d="M310 144 H418"/>
+  <path class="ln" d="M310 284 C 360 284, 360 500, 418 500"/>
+  <path class="ln" d="M760 144 H868"/>
+  <path class="ln" d="M760 284 H868"/>
+  <path class="ln" d="M590 332 V422"/>
+  <path class="ln" d="M418 260 C 340 260, 300 380, 186 422"/>
+  <path class="ln" d="M310 500 H418"/>
+  <path class="ln" d="M760 500 H868"/>
+  <path class="dl" d="M870 284 C 600 360, 400 380, 312 470"/>
+</svg>
