@@ -15,13 +15,13 @@ Lenguaje visual adaptado (no copiado) de referencias de agencia premium:
 
 - Fondo casi negro `#0b0d0b`, acento menta `#52debb`, sección verde `#163227` y sección clara crema `#faf0e6`.
 - Tipografía Poppins para títulos e Inter para texto.
-- Animaciones: revelado por scroll (`IntersectionObserver`), titular palabra por palabra, marquee infinito, orbes de fondo en movimiento, botones y tarjetas con elevación al pasar el cursor.
+- Animaciones: revelado por scroll (`IntersectionObserver`), titular palabra por palabra, orbes de fondo en movimiento, botones y tarjetas con elevación al pasar el cursor.
 - `prefers-reduced-motion` desactiva todas las animaciones.
 - Mejora progresiva: el contenido se ve aunque JavaScript falle; las palabras se dividen solo si hay JS.
 
 ## Estructura de la página
 
-Hero → capacidades → marquee → enfoque y proceso → sobre mí → proyectos → servicios → preguntas frecuentes → contacto → pie.
+Hero → proyectos → enfoque y proceso → sobre mí → servicios → preguntas frecuentes → contacto → pie.
 
 ## Pruebas
 
